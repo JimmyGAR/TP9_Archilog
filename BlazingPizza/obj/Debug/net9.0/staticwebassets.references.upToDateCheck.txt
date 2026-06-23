@@ -1,0 +1,2 @@
+C:\Users\jimmy\Documents\Main\BUT\2\Archilog\TD6\TP7\FirstClassLibrary\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\jimmy\Documents\Main\BUT\2\Archilog\TD6\TP7\FirstClassLibrary\obj\Debug\net8.0\staticwebassets.build.json
